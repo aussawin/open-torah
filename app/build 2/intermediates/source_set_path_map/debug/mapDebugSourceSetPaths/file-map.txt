@@ -1,0 +1,79 @@
+com.opentorah.thaibible.app-core-1.15.0-0 /Users/auuuz/.gradle/caches/8.13/transforms/00289a96ac475de587e0b84cc4d934b9/transformed/core-1.15.0/res
+com.opentorah.thaibible.app-ui-text-release-1 /Users/auuuz/.gradle/caches/8.13/transforms/093e70c2f96f89914e0ef2327502e539/transformed/ui-text-release/res
+com.opentorah.thaibible.app-sqlite-framework-2.4.0-2 /Users/auuuz/.gradle/caches/8.13/transforms/0a9c39c1de521c1450cf2d2562cfb385/transformed/sqlite-framework-2.4.0/res
+com.opentorah.thaibible.app-material-1.12.0-3 /Users/auuuz/.gradle/caches/8.13/transforms/0c7af73663e901ea34adfd2f508e79f3/transformed/material-1.12.0/res
+com.opentorah.thaibible.app-material-ripple-release-4 /Users/auuuz/.gradle/caches/8.13/transforms/10c3920a61fd653058c7aebb0cd4e1bd/transformed/material-ripple-release/res
+com.opentorah.thaibible.app-material-icons-extended-release-5 /Users/auuuz/.gradle/caches/8.13/transforms/1706152528dc4590546b9aa135db290b/transformed/material-icons-extended-release/res
+com.opentorah.thaibible.app-lifecycle-livedata-core-2.8.7-6 /Users/auuuz/.gradle/caches/8.13/transforms/1c99804a7e9d8a2b0c3f37bf857b32f5/transformed/lifecycle-livedata-core-2.8.7/res
+com.opentorah.thaibible.app-ui-tooling-data-release-7 /Users/auuuz/.gradle/caches/8.13/transforms/21416c683e74da7934294683af8f6afb/transformed/ui-tooling-data-release/res
+com.opentorah.thaibible.app-ui-util-release-8 /Users/auuuz/.gradle/caches/8.13/transforms/2231d237f55aba455585a36699d28197/transformed/ui-util-release/res
+com.opentorah.thaibible.app-animation-core-release-9 /Users/auuuz/.gradle/caches/8.13/transforms/251bf3ab7695ec7604589e342714e85b/transformed/animation-core-release/res
+com.opentorah.thaibible.app-navigation-runtime-2.8.5-10 /Users/auuuz/.gradle/caches/8.13/transforms/29c8a506882000477effa337a7b8798b/transformed/navigation-runtime-2.8.5/res
+com.opentorah.thaibible.app-core-splashscreen-1.0.1-11 /Users/auuuz/.gradle/caches/8.13/transforms/2ad038cd19721ae4b5e96860a3e7fb0c/transformed/core-splashscreen-1.0.1/res
+com.opentorah.thaibible.app-drawerlayout-1.1.1-12 /Users/auuuz/.gradle/caches/8.13/transforms/2b0a3905ff2afb2ba9bcc5a150cdb1ac/transformed/drawerlayout-1.1.1/res
+com.opentorah.thaibible.app-coordinatorlayout-1.1.0-13 /Users/auuuz/.gradle/caches/8.13/transforms/2b33ed6bca719bd799227cb920ef2863/transformed/coordinatorlayout-1.1.0/res
+com.opentorah.thaibible.app-material-release-14 /Users/auuuz/.gradle/caches/8.13/transforms/31efdb62aae5a5d1b13961510ae2a42b/transformed/material-release/res
+com.opentorah.thaibible.app-activity-ktx-1.9.3-15 /Users/auuuz/.gradle/caches/8.13/transforms/39073e41e4a0e1198dd64e36fd262505/transformed/activity-ktx-1.9.3/res
+com.opentorah.thaibible.app-transition-1.5.0-16 /Users/auuuz/.gradle/caches/8.13/transforms/3a06d9497aae11aad63ee468bfd851eb/transformed/transition-1.5.0/res
+com.opentorah.thaibible.app-emoji2-views-helper-1.3.0-17 /Users/auuuz/.gradle/caches/8.13/transforms/4ce0f6c3f18c5eaf1c689de5d81668ad/transformed/emoji2-views-helper-1.3.0/res
+com.opentorah.thaibible.app-customview-poolingcontainer-1.0.0-18 /Users/auuuz/.gradle/caches/8.13/transforms/4ead3d45f04fcb85e7a9d7666e63715a/transformed/customview-poolingcontainer-1.0.0/res
+com.opentorah.thaibible.app-tracing-1.2.0-19 /Users/auuuz/.gradle/caches/8.13/transforms/4fb53a30690ea7ff33f57ca5c287538e/transformed/tracing-1.2.0/res
+com.opentorah.thaibible.app-navigation-runtime-ktx-2.8.5-20 /Users/auuuz/.gradle/caches/8.13/transforms/549ae1ed010b105676ad8a4878bd388f/transformed/navigation-runtime-ktx-2.8.5/res
+com.opentorah.thaibible.app-runtime-saveable-release-21 /Users/auuuz/.gradle/caches/8.13/transforms/5828e99bef34773c18413b8eeb105a43/transformed/runtime-saveable-release/res
+com.opentorah.thaibible.app-sqlite-2.4.0-22 /Users/auuuz/.gradle/caches/8.13/transforms/5bf64bfc00fffbd976dd3b410f7ff1ec/transformed/sqlite-2.4.0/res
+com.opentorah.thaibible.app-ui-tooling-preview-release-23 /Users/auuuz/.gradle/caches/8.13/transforms/5d3fba742b7d9049c48a13855bdafc94/transformed/ui-tooling-preview-release/res
+com.opentorah.thaibible.app-ui-release-24 /Users/auuuz/.gradle/caches/8.13/transforms/5f34e0ec021e70f82cecc904167774cb/transformed/ui-release/res
+com.opentorah.thaibible.app-appcompat-resources-1.6.1-25 /Users/auuuz/.gradle/caches/8.13/transforms/60e59a872c388c3e5487eed2188c8847/transformed/appcompat-resources-1.6.1/res
+com.opentorah.thaibible.app-constraintlayout-2.0.1-26 /Users/auuuz/.gradle/caches/8.13/transforms/60e7edfd0ff4c412dc6ccad9e029dce4/transformed/constraintlayout-2.0.1/res
+com.opentorah.thaibible.app-recyclerview-1.1.0-27 /Users/auuuz/.gradle/caches/8.13/transforms/626f40d27dba387b8c50f965a3a61223/transformed/recyclerview-1.1.0/res
+com.opentorah.thaibible.app-viewpager2-1.0.0-28 /Users/auuuz/.gradle/caches/8.13/transforms/627ccac3e14a97f21ad4d6753e7d0602/transformed/viewpager2-1.0.0/res
+com.opentorah.thaibible.app-navigation-compose-2.8.5-29 /Users/auuuz/.gradle/caches/8.13/transforms/692caaeab289bacabfb80a59816a3d22/transformed/navigation-compose-2.8.5/res
+com.opentorah.thaibible.app-ui-graphics-release-30 /Users/auuuz/.gradle/caches/8.13/transforms/69891df0133ea02047b7c2861df581ad/transformed/ui-graphics-release/res
+com.opentorah.thaibible.app-lifecycle-process-2.8.7-31 /Users/auuuz/.gradle/caches/8.13/transforms/6ddfb86c7a51071de6d09580ffb8d4de/transformed/lifecycle-process-2.8.7/res
+com.opentorah.thaibible.app-lifecycle-viewmodel-savedstate-2.8.7-32 /Users/auuuz/.gradle/caches/8.13/transforms/73251389a06b76deefc924a2e2eac267/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.opentorah.thaibible.app-lifecycle-viewmodel-ktx-2.8.7-33 /Users/auuuz/.gradle/caches/8.13/transforms/738ec12078a83718badf54693ffb119f/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.opentorah.thaibible.app-lifecycle-viewmodel-release-34 /Users/auuuz/.gradle/caches/8.13/transforms/7535b8e0d6f189c27dcbd9f6d4954b4c/transformed/lifecycle-viewmodel-release/res
+com.opentorah.thaibible.app-foundation-layout-release-35 /Users/auuuz/.gradle/caches/8.13/transforms/7587e3b78026de4ae6b0310e9d78c989/transformed/foundation-layout-release/res
+com.opentorah.thaibible.app-datastore-release-36 /Users/auuuz/.gradle/caches/8.13/transforms/777083c26420a25faa2f46a18ba8af6c/transformed/datastore-release/res
+com.opentorah.thaibible.app-room-ktx-2.6.1-37 /Users/auuuz/.gradle/caches/8.13/transforms/77b119557e8890b67c3050cd4791c616/transformed/room-ktx-2.6.1/res
+com.opentorah.thaibible.app-ui-geometry-release-38 /Users/auuuz/.gradle/caches/8.13/transforms/78838d4ab72af12e1c36faf6d3fd5aae/transformed/ui-geometry-release/res
+com.opentorah.thaibible.app-fragment-1.3.6-39 /Users/auuuz/.gradle/caches/8.13/transforms/795d71ea42ce8a459a43441ba296d266/transformed/fragment-1.3.6/res
+com.opentorah.thaibible.app-navigation-common-2.8.5-40 /Users/auuuz/.gradle/caches/8.13/transforms/7c19a9045eb0822d0e1dd3ad9a384260/transformed/navigation-common-2.8.5/res
+com.opentorah.thaibible.app-lifecycle-runtime-release-41 /Users/auuuz/.gradle/caches/8.13/transforms/7c22c50bfc2ae3dc145c2ca2b9125eaa/transformed/lifecycle-runtime-release/res
+com.opentorah.thaibible.app-cardview-1.0.0-42 /Users/auuuz/.gradle/caches/8.13/transforms/80cb336014f616cd936755a8680a02b5/transformed/cardview-1.0.0/res
+com.opentorah.thaibible.app-lifecycle-livedata-core-ktx-2.8.7-43 /Users/auuuz/.gradle/caches/8.13/transforms/8148b4c07490a6bf76075122714b78ea/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.opentorah.thaibible.app-core-ktx-1.15.0-44 /Users/auuuz/.gradle/caches/8.13/transforms/8473c560f4a277c82ab7ce98fb578bdf/transformed/core-ktx-1.15.0/res
+com.opentorah.thaibible.app-lifecycle-viewmodel-compose-release-45 /Users/auuuz/.gradle/caches/8.13/transforms/87cd8c99087640f4584b0e335963e93b/transformed/lifecycle-viewmodel-compose-release/res
+com.opentorah.thaibible.app-lifecycle-livedata-2.8.7-46 /Users/auuuz/.gradle/caches/8.13/transforms/8a99db5a2b56ff0aefced8afe9929155/transformed/lifecycle-livedata-2.8.7/res
+com.opentorah.thaibible.app-emoji2-1.3.0-47 /Users/auuuz/.gradle/caches/8.13/transforms/8f9d4059acd75f4885b455cd9f1ea104/transformed/emoji2-1.3.0/res
+com.opentorah.thaibible.app-startup-runtime-1.1.1-48 /Users/auuuz/.gradle/caches/8.13/transforms/91241ed80b299f147604861568961974/transformed/startup-runtime-1.1.1/res
+com.opentorah.thaibible.app-graphics-path-1.0.1-49 /Users/auuuz/.gradle/caches/8.13/transforms/9904e318420daf81df4d4fd8bab6036a/transformed/graphics-path-1.0.1/res
+com.opentorah.thaibible.app-ui-unit-release-50 /Users/auuuz/.gradle/caches/8.13/transforms/9c01efaed960db74f7577fd2d5cdbe98/transformed/ui-unit-release/res
+com.opentorah.thaibible.app-lifecycle-runtime-ktx-release-51 /Users/auuuz/.gradle/caches/8.13/transforms/9e24ccf95aa9de63158af8eb7bf3567f/transformed/lifecycle-runtime-ktx-release/res
+com.opentorah.thaibible.app-lifecycle-runtime-compose-release-52 /Users/auuuz/.gradle/caches/8.13/transforms/a44b17b9305bf5c5079ad6fc797d528e/transformed/lifecycle-runtime-compose-release/res
+com.opentorah.thaibible.app-annotation-experimental-1.4.1-53 /Users/auuuz/.gradle/caches/8.13/transforms/b3766cd40ad3d43cf9bbbcb67fc903da/transformed/annotation-experimental-1.4.1/res
+com.opentorah.thaibible.app-material3-release-54 /Users/auuuz/.gradle/caches/8.13/transforms/b6c98459fa734e09b5539b32d523c316/transformed/material3-release/res
+com.opentorah.thaibible.app-navigation-common-ktx-2.8.5-55 /Users/auuuz/.gradle/caches/8.13/transforms/b8a5582fd216b941c153af564537a144/transformed/navigation-common-ktx-2.8.5/res
+com.opentorah.thaibible.app-foundation-release-56 /Users/auuuz/.gradle/caches/8.13/transforms/bcdac0575706fb9c6c94ba7fef84ba4a/transformed/foundation-release/res
+com.opentorah.thaibible.app-material-icons-core-release-57 /Users/auuuz/.gradle/caches/8.13/transforms/be004d1ab9a7925a07786c1008ca0d5e/transformed/material-icons-core-release/res
+com.opentorah.thaibible.app-datastore-core-release-58 /Users/auuuz/.gradle/caches/8.13/transforms/bfb1fe08f2236532c599c0df44c09559/transformed/datastore-core-release/res
+com.opentorah.thaibible.app-runtime-release-59 /Users/auuuz/.gradle/caches/8.13/transforms/c15a58be84784d0c78923c6d362fdffd/transformed/runtime-release/res
+com.opentorah.thaibible.app-room-runtime-2.6.1-60 /Users/auuuz/.gradle/caches/8.13/transforms/c3bd516ca7677df6ab76a46943720e88/transformed/room-runtime-2.6.1/res
+com.opentorah.thaibible.app-savedstate-ktx-1.2.1-61 /Users/auuuz/.gradle/caches/8.13/transforms/c6ae96dc848e599f4a883d55c9ddfd97/transformed/savedstate-ktx-1.2.1/res
+com.opentorah.thaibible.app-activity-1.9.3-62 /Users/auuuz/.gradle/caches/8.13/transforms/cc263328762019a835a906b49d78f994/transformed/activity-1.9.3/res
+com.opentorah.thaibible.app-ui-tooling-release-63 /Users/auuuz/.gradle/caches/8.13/transforms/d00b91d9e0cb449a3b787b3de71b8e17/transformed/ui-tooling-release/res
+com.opentorah.thaibible.app-savedstate-1.2.1-64 /Users/auuuz/.gradle/caches/8.13/transforms/db4cd0585d5d3442d33d7132b7a24d06/transformed/savedstate-1.2.1/res
+com.opentorah.thaibible.app-core-runtime-2.2.0-65 /Users/auuuz/.gradle/caches/8.13/transforms/deb890265027860f4dd70efafae0e0d8/transformed/core-runtime-2.2.0/res
+com.opentorah.thaibible.app-animation-release-66 /Users/auuuz/.gradle/caches/8.13/transforms/e1f956787efb72d163e54fd80a3f19a7/transformed/animation-release/res
+com.opentorah.thaibible.app-appcompat-1.6.1-67 /Users/auuuz/.gradle/caches/8.13/transforms/eb67153ae899ba181c8558d579ad87fe/transformed/appcompat-1.6.1/res
+com.opentorah.thaibible.app-profileinstaller-1.3.1-68 /Users/auuuz/.gradle/caches/8.13/transforms/eb683d1229822575ed52f12d246764c6/transformed/profileinstaller-1.3.1/res
+com.opentorah.thaibible.app-activity-compose-1.9.3-69 /Users/auuuz/.gradle/caches/8.13/transforms/fe8494a6e360252ad1d1a42f8b681c69/transformed/activity-compose-1.9.3/res
+com.opentorah.thaibible.app-datastore-preferences-release-70 /Users/auuuz/.gradle/caches/8.13/transforms/ff05f0d9542e1340fe099941cc0d53fd/transformed/datastore-preferences-release/res
+com.opentorah.thaibible.app-pngs-71 /Users/auuuz/Documents/project OpenTorah/app/build/generated/res/pngs/debug
+com.opentorah.thaibible.app-resValues-72 /Users/auuuz/Documents/project OpenTorah/app/build/generated/res/resValues/debug
+com.opentorah.thaibible.app-updated_navigation_xml-73 /Users/auuuz/Documents/project OpenTorah/app/build/generated/updated_navigation_xml/debug
+com.opentorah.thaibible.app-packageDebugResources-74 /Users/auuuz/Documents/project OpenTorah/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.opentorah.thaibible.app-packageDebugResources-75 /Users/auuuz/Documents/project OpenTorah/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.opentorah.thaibible.app-debug-76 /Users/auuuz/Documents/project OpenTorah/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.opentorah.thaibible.app-debug-77 /Users/auuuz/Documents/project OpenTorah/app/src/debug/res
+com.opentorah.thaibible.app-main-78 /Users/auuuz/Documents/project OpenTorah/app/src/main/res

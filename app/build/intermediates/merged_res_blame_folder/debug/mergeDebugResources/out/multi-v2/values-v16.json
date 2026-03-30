@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.opentorah.thaibible.app-mergeDebugResources-74:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "/Users/auuuz/.gradle/caches/9.4.1/transforms/12b9f2aee4ca6690f1ec86d6712c8832/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

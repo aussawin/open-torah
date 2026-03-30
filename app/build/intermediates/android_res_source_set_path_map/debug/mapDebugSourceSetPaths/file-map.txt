@@ -1,0 +1,7 @@
+com.opentorah.thaibible.app-pngs-0 /Users/auuuz/Documents/project OpenTorah/app/build/generated/res/pngs/debug
+com.opentorah.thaibible.app-updated_navigation_xml-1 /Users/auuuz/Documents/project OpenTorah/app/build/generated/updated_navigation_xml/debug
+com.opentorah.thaibible.app-packageDebugResources-2 /Users/auuuz/Documents/project OpenTorah/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.opentorah.thaibible.app-packageDebugResources-3 /Users/auuuz/Documents/project OpenTorah/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.opentorah.thaibible.app-debug-4 /Users/auuuz/Documents/project OpenTorah/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.opentorah.thaibible.app-debug-5 /Users/auuuz/Documents/project OpenTorah/app/src/debug/res
+com.opentorah.thaibible.app-main-6 /Users/auuuz/Documents/project OpenTorah/app/src/main/res

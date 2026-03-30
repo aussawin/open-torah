@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sqlite3 THSV.db \".tables\")",
+      "Bash(sqlite3 THSV.db \".schema\")",
+      "Bash(sqlite3 THSV.db \"SELECT COUNT\\(*\\) FROM sqlite_master WHERE type=''table'';\")",
+      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_TORAH;\")",
+      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_BOOK LIMIT 10;\")",
+      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_CHAPTER LIMIT 10;\")",
+      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_VERSE LIMIT 5;\")",
+      "Bash(sqlite3 THSV.db \"SELECT COUNT\\(*\\) FROM OPT_VERSE;\")",
+      "Bash(sqlite3 THSV.db \"SELECT BOOK_TYPE, COUNT\\(*\\) FROM OPT_BOOK GROUP BY BOOK_TYPE;\")",
+      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_BOOK WHERE BOOK_TYPE=''N'' LIMIT 5;\")"
+    ]
+  }
+}

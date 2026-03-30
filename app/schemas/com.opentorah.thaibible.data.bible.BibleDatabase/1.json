@@ -1,0 +1,142 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "56e90c3f0f786f2acadf2d5b38c9861d",
+    "entities": [
+      {
+        "tableName": "OPT_TORAH",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`TORAH_NM` TEXT NOT NULL, `BOOK_CNT` INTEGER NOT NULL, PRIMARY KEY(`TORAH_NM`))",
+        "fields": [
+          {
+            "fieldPath": "torahName",
+            "columnName": "TORAH_NM",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bookCount",
+            "columnName": "BOOK_CNT",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "TORAH_NM"
+          ]
+        }
+      },
+      {
+        "tableName": "OPT_BOOK",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`BOOK_NO` INTEGER NOT NULL, `BOOK_TYPE` TEXT NOT NULL, `BOOK_NM` TEXT NOT NULL, `CHAPTER_CNT` INTEGER NOT NULL, PRIMARY KEY(`BOOK_NO`))",
+        "fields": [
+          {
+            "fieldPath": "bookNo",
+            "columnName": "BOOK_NO",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bookType",
+            "columnName": "BOOK_TYPE",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bookName",
+            "columnName": "BOOK_NM",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chapterCount",
+            "columnName": "CHAPTER_CNT",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "BOOK_NO"
+          ]
+        }
+      },
+      {
+        "tableName": "OPT_CHAPTER",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`BOOK_NO` INTEGER NOT NULL, `CHAPTER_NO` INTEGER NOT NULL, `VERSE_CNT` INTEGER NOT NULL, PRIMARY KEY(`BOOK_NO`, `CHAPTER_NO`))",
+        "fields": [
+          {
+            "fieldPath": "bookNo",
+            "columnName": "BOOK_NO",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chapterNo",
+            "columnName": "CHAPTER_NO",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "verseCount",
+            "columnName": "VERSE_CNT",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "BOOK_NO",
+            "CHAPTER_NO"
+          ]
+        }
+      },
+      {
+        "tableName": "OPT_VERSE",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`BOOK_NO` INTEGER NOT NULL, `CHAPTER_NO` INTEGER NOT NULL, `VERSE_NO` INTEGER NOT NULL, `CONTENTS` TEXT NOT NULL, PRIMARY KEY(`BOOK_NO`, `CHAPTER_NO`, `VERSE_NO`))",
+        "fields": [
+          {
+            "fieldPath": "bookNo",
+            "columnName": "BOOK_NO",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chapterNo",
+            "columnName": "CHAPTER_NO",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "verseNo",
+            "columnName": "VERSE_NO",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "contents",
+            "columnName": "CONTENTS",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "BOOK_NO",
+            "CHAPTER_NO",
+            "VERSE_NO"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '56e90c3f0f786f2acadf2d5b38c9861d')"
+    ]
+  }
+}

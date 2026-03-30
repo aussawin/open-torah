@@ -1,0 +1,167 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.opentorah.thaibible"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <permission
+11-->[androidx.core:core:1.15.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/a0dd16811f7a5cc92eb1cadc99453602/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+12        android:name="com.opentorah.thaibible.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.15.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/a0dd16811f7a5cc92eb1cadc99453602/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.15.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/a0dd16811f7a5cc92eb1cadc99453602/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.opentorah.thaibible.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.15.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/a0dd16811f7a5cc92eb1cadc99453602/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.15.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/a0dd16811f7a5cc92eb1cadc99453602/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:4:5-26:19
+18        android:name="com.opentorah.thaibible.App"
+18-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:5:9-28
+19        android:allowBackup="false"
+19-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:6:9-36
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.15.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/a0dd16811f7a5cc92eb1cadc99453602/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+21        android:dataExtractionRules="@xml/data_extraction_rules"
+21-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:7:9-65
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+23-->INJECTED
+24        android:fullBackupContent="@xml/backup_rules"
+24-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:8:9-54
+25        android:icon="@mipmap/ic_launcher"
+25-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:9:9-43
+26        android:label="@string/app_name"
+26-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:10:9-41
+27        android:networkSecurityConfig="@xml/network_security_config"
+27-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:11:9-69
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:12:9-54
+29        android:supportsRtl="true"
+29-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:13:9-35
+30        android:theme="@style/Theme.ThaiBlibleApp.Starting" >
+30-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:14:9-60
+31        <activity
+31-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:16:9-24:20
+32            android:name="com.opentorah.thaibible.MainActivity"
+32-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:17:13-41
+33            android:exported="true"
+33-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:18:13-36
+34            android:windowSoftInputMode="adjustResize" >
+34-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:19:13-55
+35            <intent-filter>
+35-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:20:13-23:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:21:17-69
+36-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:21:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:22:17-77
+38-->/Users/auuuz/Documents/project OpenTorah/app/src/main/AndroidManifest.xml:22:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/auuuz/.gradle/caches/9.4.1/transforms/3e06934bf8dd40dee81431ec1413c0b6/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+42            android:name="androidx.compose.ui.tooling.PreviewActivity"
+42-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/auuuz/.gradle/caches/9.4.1/transforms/3e06934bf8dd40dee81431ec1413c0b6/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+43            android:exported="true" />
+43-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/auuuz/.gradle/caches/9.4.1/transforms/3e06934bf8dd40dee81431ec1413c0b6/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+44
+45        <uses-library
+45-->[androidx.window:window:1.0.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/397613984d2dd151affb42fee26661e2/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+46            android:name="androidx.window.extensions"
+46-->[androidx.window:window:1.0.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/397613984d2dd151affb42fee26661e2/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+47            android:required="false" />
+47-->[androidx.window:window:1.0.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/397613984d2dd151affb42fee26661e2/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+48        <uses-library
+48-->[androidx.window:window:1.0.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/397613984d2dd151affb42fee26661e2/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+49            android:name="androidx.window.sidecar"
+49-->[androidx.window:window:1.0.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/397613984d2dd151affb42fee26661e2/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+50            android:required="false" />
+50-->[androidx.window:window:1.0.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/397613984d2dd151affb42fee26661e2/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+51
+52        <provider
+52-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+53            android:name="androidx.startup.InitializationProvider"
+53-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+54            android:authorities="com.opentorah.thaibible.androidx-startup"
+54-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+55            android:exported="false" >
+55-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+56            <meta-data
+56-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+57-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+58                android:value="androidx.startup" />
+58-->[androidx.emoji2:emoji2:1.3.0] /Users/auuuz/.gradle/caches/9.4.1/transforms/1e10d32819b4cab4d46fc3ec01db718c/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+59            <meta-data
+59-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/auuuz/.gradle/caches/9.4.1/transforms/01d317f8c9b77da90074b4ca98be7dbd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+60-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/auuuz/.gradle/caches/9.4.1/transforms/01d317f8c9b77da90074b4ca98be7dbd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+61                android:value="androidx.startup" />
+61-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/auuuz/.gradle/caches/9.4.1/transforms/01d317f8c9b77da90074b4ca98be7dbd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+62            <meta-data
+62-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+63-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+64                android:value="androidx.startup" />
+64-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+65        </provider>
+66
+67        <service
+67-->[androidx.room:room-runtime-android:2.7.2] /Users/auuuz/.gradle/caches/9.4.1/transforms/d8fb29c1ae028f53e324c3b9e209d439/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
+68            android:name="androidx.room.MultiInstanceInvalidationService"
+68-->[androidx.room:room-runtime-android:2.7.2] /Users/auuuz/.gradle/caches/9.4.1/transforms/d8fb29c1ae028f53e324c3b9e209d439/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
+69            android:directBootAware="true"
+69-->[androidx.room:room-runtime-android:2.7.2] /Users/auuuz/.gradle/caches/9.4.1/transforms/d8fb29c1ae028f53e324c3b9e209d439/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
+70            android:exported="false" />
+70-->[androidx.room:room-runtime-android:2.7.2] /Users/auuuz/.gradle/caches/9.4.1/transforms/d8fb29c1ae028f53e324c3b9e209d439/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
+71
+72        <receiver
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+73            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+74            android:directBootAware="false"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+75            android:enabled="true"
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+76            android:exported="true"
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+77            android:permission="android.permission.DUMP" >
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+79                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+80            </intent-filter>
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+82                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+85                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+88                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/auuuz/.gradle/caches/9.4.1/transforms/ec9081e989fcf1f0834653af6c2cb851/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+89            </intent-filter>
+90        </receiver>
+91    </application>
+92
+93</manifest>
