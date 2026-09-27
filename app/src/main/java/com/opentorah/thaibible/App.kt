@@ -22,6 +22,7 @@ class App : Application() {
             .fallbackToDestructiveMigration(dropAllTables = true)
             .build()
         userDatabase = Room.databaseBuilder(this, UserDatabase::class.java, "user.db")
+            .addMigrations(UserDatabase.MIGRATION_1_2)
             .fallbackToDestructiveMigration(dropAllTables = false)
             .build()
         bibleRepository = BibleRepository(bibleDatabase)

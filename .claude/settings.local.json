@@ -10,7 +10,14 @@
       "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_VERSE LIMIT 5;\")",
       "Bash(sqlite3 THSV.db \"SELECT COUNT\\(*\\) FROM OPT_VERSE;\")",
       "Bash(sqlite3 THSV.db \"SELECT BOOK_TYPE, COUNT\\(*\\) FROM OPT_BOOK GROUP BY BOOK_TYPE;\")",
-      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_BOOK WHERE BOOK_TYPE=''N'' LIMIT 5;\")"
+      "Bash(sqlite3 THSV.db \"SELECT * FROM OPT_BOOK WHERE BOOK_TYPE=''N'' LIMIT 5;\")",
+      "Bash(sqlite3 *)",
+      "Bash(md5 *)",
+      "Bash(xargs cat -n)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(./gradlew clean *)",
+      "Bash(bash gradlew clean assembleDebug)",
+      "Bash(bash gradlew assembleDebug)"
     ]
   }
 }

@@ -19,5 +19,6 @@ data class Pin(
     @ColumnInfo(name = "verse_start") val verseStart: Int,
     @ColumnInfo(name = "verse_end") val verseEnd: Int,       // == verseStart for single-verse pins
     @ColumnInfo(name = "note") val note: String = "",
-    @ColumnInfo(name = "created_at") val createdAt: Long = System.currentTimeMillis()
+    @ColumnInfo(name = "created_at") val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(name = "color", defaultValue = "#2196F3") val color: String = "#2196F3"
 )

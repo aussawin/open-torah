@@ -16,6 +16,10 @@ class TabletReaderState {
         private set
     var sidePanelVisible by mutableStateOf(true)
         private set
+    var bookmarkPanelVisible by mutableStateOf(false)
+        private set
+    var searchSheetVisible by mutableStateOf(false)
+        private set
 
     fun selectBook(newBookNo: Int) {
         if (bookNo != newBookNo) {
@@ -30,8 +34,40 @@ class TabletReaderState {
         highlightVerse = highlight
     }
 
+    fun navigateToPin(pinBookNo: Int, pinChapterNo: Int, pinVerseStart: Int) {
+        if (bookNo != pinBookNo) {
+            bookNo = pinBookNo
+        }
+        chapterNo = pinChapterNo
+        highlightVerse = pinVerseStart
+        bookmarkPanelVisible = false
+    }
+
+    fun navigateToSearchResult(resultBookNo: Int, resultChapterNo: Int, resultVerseNo: Int) {
+        if (bookNo != resultBookNo) {
+            bookNo = resultBookNo
+        }
+        chapterNo = resultChapterNo
+        highlightVerse = resultVerseNo
+        searchSheetVisible = false
+    }
+
     fun toggleSidePanel() {
         sidePanelVisible = !sidePanelVisible
+        if (sidePanelVisible) bookmarkPanelVisible = false
+    }
+
+    fun toggleBookmarkPanel() {
+        bookmarkPanelVisible = !bookmarkPanelVisible
+        if (bookmarkPanelVisible) sidePanelVisible = false
+    }
+
+    fun toggleSearchSheet() {
+        searchSheetVisible = !searchSheetVisible
+    }
+
+    fun dismissSearchSheet() {
+        searchSheetVisible = false
     }
 }
 

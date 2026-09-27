@@ -26,4 +26,8 @@ class PinsViewModel(private val pinRepo: PinRepository) : ViewModel() {
     fun deletePin(pin: Pin) {
         viewModelScope.launch { pinRepo.removePin(pin) }
     }
+
+    fun updatePinColor(pinId: Long, color: String) {
+        viewModelScope.launch { pinRepo.updatePinColor(pinId, color) }
+    }
 }

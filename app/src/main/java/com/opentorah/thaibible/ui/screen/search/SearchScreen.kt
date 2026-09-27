@@ -32,6 +32,8 @@ import com.opentorah.thaibible.ui.components.ThemeToggleButton
 import com.opentorah.thaibible.ui.navigation.Screen
 import com.opentorah.thaibible.ui.theme.ThemeMode
 
+import com.opentorah.thaibible.data.bible.dao.SearchResultTuple
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SearchScreen(
@@ -52,61 +54,76 @@ fun SearchScreen(
             )
         }
     ) { innerPadding ->
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding)
-        ) {
-            TextField(
-                value = query,
-                onValueChange = viewModel::onQueryChanged,
-                placeholder = { Text("ค้นหาข้อพระคัมภีร์…") },
-                singleLine = true,
-                trailingIcon = {
-                    if (query.isNotEmpty()) {
-                        IconButton(onClick = viewModel::clearQuery) {
-                            Icon(Icons.Default.Clear, contentDescription = "ล้าง")
-                        }
-                    }
-                },
-                colors = TextFieldDefaults.colors(
-                    focusedContainerColor = MaterialTheme.colorScheme.surface,
-                    unfocusedContainerColor = MaterialTheme.colorScheme.surface,
-                    focusedIndicatorColor = MaterialTheme.colorScheme.primary,
-                    unfocusedIndicatorColor = MaterialTheme.colorScheme.outline
-                ),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 8.dp)
-            )
+        SearchContent(
+            query = query,
+            onQueryChanged = viewModel::onQueryChanged,
+            onClearQuery = viewModel::clearQuery,
+            results = results,
+            isSearching = isSearching,
+            onResultClick = { result ->
+                navController.navigate(
+                    Screen.Reader.createRoute(result.bookNo, result.chapterNo, highlightVerse = result.verseNo)
+                )
+            },
+            modifier = Modifier.padding(innerPadding)
+        )
+    }
+}
 
-            Box(modifier = Modifier.fillMaxSize()) {
-                when {
-                    isSearching -> CircularProgressIndicator(modifier = Modifier.align(Alignment.Center))
-                    results.isEmpty() && query.length >= 2 -> {
-                        Text(
-                            text = "ไม่พบผลลัพธ์",
-                            modifier = Modifier.align(Alignment.Center),
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
+// Stateless search content — reused in both SearchScreen (phone) and tablet search bottom sheet
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SearchContent(
+    query: String,
+    onQueryChanged: (String) -> Unit,
+    onClearQuery: () -> Unit,
+    results: List<SearchResultTuple>,
+    isSearching: Boolean,
+    onResultClick: (SearchResultTuple) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Column(modifier = modifier.fillMaxSize()) {
+        TextField(
+            value = query,
+            onValueChange = onQueryChanged,
+            placeholder = { Text("ค้นหาข้อพระคัมภีร์…") },
+            singleLine = true,
+            trailingIcon = {
+                if (query.isNotEmpty()) {
+                    IconButton(onClick = onClearQuery) {
+                        Icon(Icons.Default.Clear, contentDescription = "ล้าง")
                     }
-                    else -> {
-                        LazyColumn(modifier = Modifier.fillMaxSize()) {
-                            items(results, key = { "${it.bookNo}-${it.chapterNo}-${it.verseNo}" }) { result ->
-                                SearchResultItem(
-                                    result = result,
-                                    query = query,
-                                    onClick = {
-                                        navController.navigate(
-                                            Screen.Reader.createRoute(
-                                                result.bookNo,
-                                                result.chapterNo,
-                                                highlightVerse = result.verseNo
-                                            )
-                                        )
-                                    }
-                                )
-                            }
+                }
+            },
+            colors = TextFieldDefaults.colors(
+                focusedContainerColor = MaterialTheme.colorScheme.surface,
+                unfocusedContainerColor = MaterialTheme.colorScheme.surface,
+                focusedIndicatorColor = MaterialTheme.colorScheme.primary,
+                unfocusedIndicatorColor = MaterialTheme.colorScheme.outline
+            ),
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 8.dp)
+        )
+
+        Box(modifier = Modifier.fillMaxSize()) {
+            when {
+                isSearching -> CircularProgressIndicator(modifier = Modifier.align(Alignment.Center))
+                results.isEmpty() && query.length >= 2 -> {
+                    Text(
+                        text = "ไม่พบผลลัพธ์",
+                        modifier = Modifier.align(Alignment.Center),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+                else -> {
+                    LazyColumn(modifier = Modifier.fillMaxSize()) {
+                        items(results, key = { "${it.bookNo}-${it.chapterNo}-${it.verseNo}" }) { result ->
+                            SearchResultItem(
+                                result = result,
+                                query = query,
+                                onClick = { onResultClick(result) }
+                            )
                         }
                     }
                 }

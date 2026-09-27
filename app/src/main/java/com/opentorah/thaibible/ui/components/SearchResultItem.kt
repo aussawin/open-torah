@@ -24,7 +24,7 @@ fun SearchResultItem(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .clickable(onClick = onClick)
+            .clickable(onClick = onClick, onClickLabel = "เปิดอ่าน ${result.bookName} ${result.chapterNo}:${result.verseNo}")
     ) {
         Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) {
             Text(

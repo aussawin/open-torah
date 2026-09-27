@@ -21,6 +21,14 @@ class PinRepository(
 
     suspend fun removePin(pin: Pin) = pinDao.delete(pin)
 
+    suspend fun updatePinColor(pinId: Long, color: String) = pinDao.updateColor(pinId, color)
+
+    suspend fun pinWithColor(bookNo: Int, chapterNo: Int, verseNo: Int, color: String) =
+        pinDao.pinWithColorAtomic(bookNo, chapterNo, verseNo, color)
+
+    suspend fun findPinCoveringVerse(bookNo: Int, chapterNo: Int, verseNo: Int): Pin? =
+        pinDao.findPinCoveringVerse(bookNo, chapterNo, verseNo)
+
     fun isVersePinned(bookNo: Int, chapterNo: Int, verseNo: Int): Flow<Boolean> =
         pinDao.isVersePinned(bookNo, chapterNo, verseNo)
 

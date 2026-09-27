@@ -7,15 +7,14 @@ import com.opentorah.thaibible.data.bible.entity.Verse
 import com.opentorah.thaibible.data.preferences.UserPreferences
 import com.opentorah.thaibible.data.repository.BibleRepository
 import com.opentorah.thaibible.data.repository.PinRepository
+import com.opentorah.thaibible.ui.components.DEFAULT_PIN_COLOR
 import com.opentorah.thaibible.ui.theme.ThemeMode
-import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-
 class ReaderViewModel(
     val bookNo: Int,
     val chapterNo: Int,
@@ -38,14 +37,19 @@ class ReaderViewModel(
         // Use MAX_VALUE as placeholder so hasNextChapter is not falsely disabled while loading
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), Int.MAX_VALUE)
 
-    // All pinned verse numbers for this chapter as a flat set
-    val pinnedVerseNos: StateFlow<Set<Int>> = pinRepo.getAllPins()
+    // Map of pinned verse number → color hex for this chapter
+    val pinnedVerseColors: StateFlow<Map<Int, String>> = pinRepo.getAllPins()
         .map { pins ->
-            pins.filter { it.bookNo == bookNo && it.chapterNo == chapterNo }
-                .flatMap { (it.verseStart..it.verseEnd).toList() }
-                .toSet()
+            val chapterPins = pins.filter { it.bookNo == bookNo && it.chapterNo == chapterNo }
+            val map = mutableMapOf<Int, String>()
+            for (pin in chapterPins) {
+                for (v in pin.verseStart..pin.verseEnd) {
+                    map[v] = pin.color
+                }
+            }
+            map.toMap()
         }
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptySet())
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyMap())
 
     // Font size (persisted via DataStore)
     val fontSizeSp: StateFlow<Float> = userPreferences.fontSizeSp
@@ -54,12 +58,6 @@ class ReaderViewModel(
     // Theme mode (persisted via DataStore)
     val themeMode: StateFlow<ThemeMode> = userPreferences.themeMode
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), ThemeMode.NORMAL)
-
-    private val _selectionMode = MutableStateFlow(false)
-    val selectionMode: StateFlow<Boolean> = _selectionMode
-
-    private val _selectedVerses = MutableStateFlow<Set<Int>>(emptySet())
-    val selectedVerses: StateFlow<Set<Int>> = _selectedVerses
 
     val hasPrevChapter: Boolean get() = chapterNo > 1
     val hasNextChapter: Boolean get() = chapterNo < chapterCount.value
@@ -80,29 +78,16 @@ class ReaderViewModel(
         viewModelScope.launch { pinRepo.togglePin(bookNo, chapterNo, verseNo) }
     }
 
-    fun onLongPressVerse(verseNo: Int) {
-        _selectionMode.value = true
-        _selectedVerses.value = setOf(verseNo)
-    }
-
-    fun onTapVerseInSelectionMode(verseNo: Int) {
-        val first = _selectedVerses.value.minOrNull() ?: verseNo
-        _selectedVerses.value = (minOf(first, verseNo)..maxOf(first, verseNo)).toSet()
-    }
-
-    fun confirmRangePin() {
-        val selected = _selectedVerses.value
-        if (selected.isNotEmpty()) {
-            viewModelScope.launch {
-                pinRepo.pinRange(bookNo, chapterNo, selected.min(), selected.max())
+    fun updatePinColor(verseNo: Int, colorHex: String) {
+        viewModelScope.launch {
+            val pin = pinRepo.findPinCoveringVerse(bookNo, chapterNo, verseNo)
+            if (pin != null) {
+                pinRepo.updatePinColor(pin.id, colorHex)
             }
         }
-        _selectionMode.value = false
-        _selectedVerses.value = emptySet()
     }
 
-    fun cancelSelection() {
-        _selectionMode.value = false
-        _selectedVerses.value = emptySet()
+    fun pinVerseWithColor(verseNo: Int, colorHex: String) {
+        viewModelScope.launch { pinRepo.pinWithColor(bookNo, chapterNo, verseNo, colorHex) }
     }
 }

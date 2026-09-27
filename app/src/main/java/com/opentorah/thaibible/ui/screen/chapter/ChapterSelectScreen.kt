@@ -87,7 +87,7 @@ fun ChapterGridPane(
                 ),
                 modifier = Modifier
                     .aspectRatio(1f)
-                    .clickable { onChapterSelected(chapter) }
+                    .clickable(onClickLabel = "เปิดบทที่ ${chapter.chapterNo}") { onChapterSelected(chapter) }
             ) {
                 Box(
                     contentAlignment = Alignment.Center,

@@ -28,7 +28,7 @@ fun BookListItem(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .clickable(onClick = onClick)
+                .clickable(onClick = onClick, onClickLabel = "เลือก ${book.bookName}")
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
@@ -46,7 +46,7 @@ fun BookListItem(
             }
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                contentDescription = null,
+                contentDescription = "เลือกหนังสือ",
                 tint = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }

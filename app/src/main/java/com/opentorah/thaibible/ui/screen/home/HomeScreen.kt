@@ -74,12 +74,12 @@ fun BookListPane(
             Tab(
                 selected = selectedTab == 0,
                 onClick = { selectedTab = 0 },
-                text = { Text("พันธสัญญาเดิม") }
+                text = { Text("พระคัมภีร์ทานัก") }
             )
             Tab(
                 selected = selectedTab == 1,
                 onClick = { selectedTab = 1 },
-                text = { Text("พันธสัญญาใหม่") }
+                text = { Text("พันธสัญญารื้อฟื้นใหม่") }
             )
         }
         val books = if (selectedTab == 0) otBooks else ntBooks

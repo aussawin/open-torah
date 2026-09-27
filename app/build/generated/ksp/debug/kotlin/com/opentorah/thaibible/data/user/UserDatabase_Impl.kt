@@ -34,13 +34,13 @@ public class UserDatabase_Impl : UserDatabase() {
   }
 
   protected override fun createOpenDelegate(): RoomOpenDelegate {
-    val _openDelegate: RoomOpenDelegate = object : RoomOpenDelegate(1,
-        "95aa5d22d4be9c2f0400da77cce25a9c", "c26a66ff89894401a679d262871279ff") {
+    val _openDelegate: RoomOpenDelegate = object : RoomOpenDelegate(2,
+        "6caf03b9c8b7d8f5958b7c12fd850fe9", "26cd345472aa4f3898c84aabb22bf193") {
       public override fun createAllTables(connection: SQLiteConnection) {
-        connection.execSQL("CREATE TABLE IF NOT EXISTS `pins` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `book_no` INTEGER NOT NULL, `chapter_no` INTEGER NOT NULL, `verse_start` INTEGER NOT NULL, `verse_end` INTEGER NOT NULL, `note` TEXT NOT NULL, `created_at` INTEGER NOT NULL)")
+        connection.execSQL("CREATE TABLE IF NOT EXISTS `pins` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `book_no` INTEGER NOT NULL, `chapter_no` INTEGER NOT NULL, `verse_start` INTEGER NOT NULL, `verse_end` INTEGER NOT NULL, `note` TEXT NOT NULL, `created_at` INTEGER NOT NULL, `color` TEXT NOT NULL DEFAULT '#2196F3')")
         connection.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_pins_book_no_chapter_no_verse_start_verse_end` ON `pins` (`book_no`, `chapter_no`, `verse_start`, `verse_end`)")
         connection.execSQL("CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)")
-        connection.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '95aa5d22d4be9c2f0400da77cce25a9c')")
+        connection.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '6caf03b9c8b7d8f5958b7c12fd850fe9')")
       }
 
       public override fun dropAllTables(connection: SQLiteConnection) {
@@ -77,6 +77,8 @@ public class UserDatabase_Impl : UserDatabase() {
         _columnsPins.put("note", TableInfo.Column("note", "TEXT", true, 0, null,
             TableInfo.CREATED_FROM_ENTITY))
         _columnsPins.put("created_at", TableInfo.Column("created_at", "INTEGER", true, 0, null,
+            TableInfo.CREATED_FROM_ENTITY))
+        _columnsPins.put("color", TableInfo.Column("color", "TEXT", true, 0, "'#2196F3'",
             TableInfo.CREATED_FROM_ENTITY))
         val _foreignKeysPins: MutableSet<TableInfo.ForeignKey> = mutableSetOf()
         val _indicesPins: MutableSet<TableInfo.Index> = mutableSetOf()
